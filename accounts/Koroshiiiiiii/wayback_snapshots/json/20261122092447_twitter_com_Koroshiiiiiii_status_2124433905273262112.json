@@ -1,0 +1,206 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2124433843595943936"
+      ]
+    },
+    "author_id": "2057743680061255680",
+    "conversation_id": "2124433905273262112",
+    "created_at": "2026-11-22T09:24:47.000Z",
+    "display_text_range": [
+      0,
+      8
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T10:24:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2124433905273262112"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/6nc83ORaFO",
+          "end": 32,
+          "expanded_url": "https://x.com/Koroshiiiiiii/status/2124433905273262112/video/1",
+          "media_key": "13_2124433843595943936",
+          "start": 9,
+          "url": "https://t.co/6nc83ORaFO"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124433905273262112",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2124433843595943936"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "骑马模拟器... https://t.co/6nc83ORaFO"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 7623,
+        "height": 1280,
+        "media_key": "13_2124433843595943936",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2124433843595943936/img/FRP7M7PjH0N7uNP6.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2124433843595943936/vid/avc1/320x568/LISRViMNouOQ3ueG.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2124433843595943936/vid/avc1/480x852/wcgFWDJx9jzzSqO8.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2124433843595943936/vid/avc1/720x1280/uPpEJW2L4CwKeBvU.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2124433843595943936/pl/tb55xM4_-jTZzuo4.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2124433843595943936"
+          ]
+        },
+        "author_id": "2057743680061255680",
+        "conversation_id": "2124433905273262112",
+        "created_at": "2026-11-22T09:24:47.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T10:24:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124433905273262112"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/6nc83ORaFO",
+              "end": 32,
+              "expanded_url": "https://x.com/Koroshiiiiiii/status/2124433905273262112/video/1",
+              "media_key": "13_2124433843595943936",
+              "start": 9,
+              "url": "https://t.co/6nc83ORaFO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124433905273262112",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2124433843595943936"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "骑马模拟器... https://t.co/6nc83ORaFO"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-22T08:44:46.000Z",
+        "description": "🚪77（防扰）\n可以叫小杀\n@lengcuicui119（日常版）\n我的旅行报告👇🏻",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 28,
+                "start": 14,
+                "username": "lengcuicui119"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "kdocs.cn/l/ck8FK6qyzSlm…",
+                "end": 23,
+                "expanded_url": "https://www.kdocs.cn/l/ck8FK6qyzSlm?f=301",
+                "start": 0,
+                "url": "https://t.co/FW3Drp31XR"
+              }
+            ]
+          }
+        },
+        "id": "2057743680061255680",
+        "is_identity_verified": false,
+        "location": "✟升天✟ ",
+        "most_recent_tweet_id": "2124433905273262112",
+        "name": "山本殺し",
+        "pinned_tweet_id": "2103357747303694610",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2057743680061255680/1779439885",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2057744621166628864/0Fz6K0Ld_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 580,
+          "following_count": 282,
+          "like_count": 3873,
+          "listed_count": 0,
+          "media_count": 13,
+          "tweet_count": 865
+        },
+        "url": "https://t.co/FW3Drp31XR",
+        "username": "Koroshiiiiiii",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

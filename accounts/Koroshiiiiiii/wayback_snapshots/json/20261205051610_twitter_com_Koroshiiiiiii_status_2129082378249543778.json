@@ -1,0 +1,305 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "16_2128555282590777344"
+      ],
+      "media_source_tweet_id": [
+        "2128555290467659931"
+      ]
+    },
+    "author_id": "2057743680061255680",
+    "conversation_id": "2129082378249543778",
+    "created_at": "2026-12-05T05:16:10.000Z",
+    "display_text_range": [
+      0,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-05T06:16:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129082378249543778"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "593151512",
+          "start": 3,
+          "username": "gifskeepsgiving"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/EOTa3aTaIr",
+          "end": 44,
+          "expanded_url": "https://x.com/gifskeepsgiving/status/2128555290467659931/photo/1",
+          "media_key": "16_2128555282590777344",
+          "start": 21,
+          "url": "https://t.co/EOTa3aTaIr"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129082378249543778",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "16_2128555282590777344"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 6185
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128555290467659931",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @gifskeepsgiving: https://t.co/EOTa3aTaIr"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 206,
+        "media_key": "16_2128555282590777344",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HYolwH-awAAdacv.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HYolwH-awAAdacv.mp4"
+          }
+        ],
+        "width": 480
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2128555282590777344"
+          ],
+          "media_source_tweet_id": [
+            "2128555290467659931"
+          ]
+        },
+        "author_id": "2057743680061255680",
+        "conversation_id": "2129082378249543778",
+        "created_at": "2026-12-05T05:16:10.000Z",
+        "display_text_range": [
+          0,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T06:16:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129082378249543778"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "593151512",
+              "start": 3,
+              "username": "gifskeepsgiving"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/EOTa3aTaIr",
+              "end": 44,
+              "expanded_url": "https://x.com/gifskeepsgiving/status/2128555290467659931/photo/1",
+              "media_key": "16_2128555282590777344",
+              "start": 21,
+              "url": "https://t.co/EOTa3aTaIr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129082378249543778",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "16_2128555282590777344"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 6185
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128555290467659931",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @gifskeepsgiving: https://t.co/EOTa3aTaIr"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2128555282590777344"
+          ]
+        },
+        "author_id": "593151512",
+        "conversation_id": "2128555290467659931",
+        "created_at": "2026-12-03T18:21:42.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T19:21:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128555290467659931"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/EOTa3aTaIr",
+              "end": 23,
+              "expanded_url": "https://x.com/gifskeepsgiving/status/2128555290467659931/photo/1",
+              "media_key": "16_2128555282590777344",
+              "start": 0,
+              "url": "https://t.co/EOTa3aTaIr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128555290467659931",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "16_2128555282590777344"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 6197,
+          "impression_count": 754184,
+          "like_count": 52347,
+          "quote_count": 279,
+          "reply_count": 86,
+          "retweet_count": 6185
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/EOTa3aTaIr"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-22T08:44:46.000Z",
+        "description": "🚪77（防扰）\n可以叫小杀\n@lengcuicui119（日常版）\n我的旅行报告👇🏻",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 28,
+                "start": 14,
+                "username": "lengcuicui119"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "kdocs.cn/l/ck8FK6qyzSlm…",
+                "end": 23,
+                "expanded_url": "https://www.kdocs.cn/l/ck8FK6qyzSlm?f=301",
+                "start": 0,
+                "url": "https://t.co/FW3Drp31XR"
+              }
+            ]
+          }
+        },
+        "id": "2057743680061255680",
+        "is_identity_verified": false,
+        "location": "✟升天✟ ",
+        "most_recent_tweet_id": "2129082378249543778",
+        "name": "山本殺し",
+        "pinned_tweet_id": "2103357747303694610",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2057743680061255680/1779439885",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2057744621166628864/0Fz6K0Ld_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 575,
+          "following_count": 282,
+          "like_count": 3883,
+          "listed_count": 1,
+          "media_count": 15,
+          "tweet_count": 871
+        },
+        "url": "https://t.co/FW3Drp31XR",
+        "username": "Koroshiiiiiii",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2012-05-28T23:18:44.000Z",
+        "description": "Swaggiest GIFs Poster 😼 ~ DM Submissions",
+        "id": "593151512",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128905967568097333",
+        "name": "GIFs that keeps on giving",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/593151512/1791562730",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2335466057/e9v25zwi4dvmbdbat9gu_normal.gif",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3748,
+          "following_count": 20,
+          "like_count": 435,
+          "listed_count": 11,
+          "media_count": 104,
+          "tweet_count": 119
+        },
+        "url": "",
+        "username": "gifskeepsgiving",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

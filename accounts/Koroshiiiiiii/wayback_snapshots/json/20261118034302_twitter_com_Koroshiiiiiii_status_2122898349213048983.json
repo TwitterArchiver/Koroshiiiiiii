@@ -1,0 +1,278 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2122898317135032320",
+        "3_2122898317080453120",
+        "3_2122898317067874304",
+        "3_2122898317143343104"
+      ]
+    },
+    "author_id": "2057743680061255680",
+    "conversation_id": "2122898349213048983",
+    "created_at": "2026-11-18T03:43:02.000Z",
+    "display_text_range": [
+      0,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T04:43:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2122898349213048983"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/20ZjblK1my",
+          "end": 42,
+          "expanded_url": "https://x.com/Koroshiiiiiii/status/2122898349213048983/photo/1",
+          "media_key": "3_2122898317135032320",
+          "start": 19,
+          "url": "https://t.co/20ZjblK1my"
+        },
+        {
+          "display_url": "pic.x.com/20ZjblK1my",
+          "end": 42,
+          "expanded_url": "https://x.com/Koroshiiiiiii/status/2122898349213048983/photo/2",
+          "media_key": "3_2122898317080453120",
+          "start": 19,
+          "url": "https://t.co/20ZjblK1my"
+        },
+        {
+          "display_url": "pic.x.com/20ZjblK1my",
+          "end": 42,
+          "expanded_url": "https://x.com/Koroshiiiiiii/status/2122898349213048983/photo/3",
+          "media_key": "3_2122898317067874304",
+          "start": 19,
+          "url": "https://t.co/20ZjblK1my"
+        },
+        {
+          "display_url": "pic.x.com/20ZjblK1my",
+          "end": 42,
+          "expanded_url": "https://x.com/Koroshiiiiiii/status/2122898349213048983/photo/4",
+          "media_key": "3_2122898317143343104",
+          "start": 19,
+          "url": "https://t.co/20ZjblK1my"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122898349213048983",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2122898317135032320"
+      },
+      {
+        "media_key": "3_2122898317080453120"
+      },
+      {
+        "media_key": "3_2122898317067874304"
+      },
+      {
+        "media_key": "3_2122898317143343104"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "沉迷在捆绑艺术里...无法自拔... https://t.co/20ZjblK1my"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2122898317135032320",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXYMxZcbsAAz-n-.jpg",
+        "width": 4096
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2122898317080453120",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXYMxZPa4AAl-1J.jpg",
+        "width": 4096
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2122898317067874304",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXYMxZMa8AAqtDV.jpg",
+        "width": 4096
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2122898317143343104",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXYMxZeagAAn8JJ.jpg",
+        "width": 4096
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122898317135032320",
+            "3_2122898317080453120",
+            "3_2122898317067874304",
+            "3_2122898317143343104"
+          ]
+        },
+        "author_id": "2057743680061255680",
+        "conversation_id": "2122898349213048983",
+        "created_at": "2026-11-18T03:43:02.000Z",
+        "display_text_range": [
+          0,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T04:43:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122898349213048983"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/20ZjblK1my",
+              "end": 42,
+              "expanded_url": "https://x.com/Koroshiiiiiii/status/2122898349213048983/photo/1",
+              "media_key": "3_2122898317135032320",
+              "start": 19,
+              "url": "https://t.co/20ZjblK1my"
+            },
+            {
+              "display_url": "pic.x.com/20ZjblK1my",
+              "end": 42,
+              "expanded_url": "https://x.com/Koroshiiiiiii/status/2122898349213048983/photo/2",
+              "media_key": "3_2122898317080453120",
+              "start": 19,
+              "url": "https://t.co/20ZjblK1my"
+            },
+            {
+              "display_url": "pic.x.com/20ZjblK1my",
+              "end": 42,
+              "expanded_url": "https://x.com/Koroshiiiiiii/status/2122898349213048983/photo/3",
+              "media_key": "3_2122898317067874304",
+              "start": 19,
+              "url": "https://t.co/20ZjblK1my"
+            },
+            {
+              "display_url": "pic.x.com/20ZjblK1my",
+              "end": 42,
+              "expanded_url": "https://x.com/Koroshiiiiiii/status/2122898349213048983/photo/4",
+              "media_key": "3_2122898317143343104",
+              "start": 19,
+              "url": "https://t.co/20ZjblK1my"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122898349213048983",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2122898317135032320"
+          },
+          {
+            "media_key": "3_2122898317080453120"
+          },
+          {
+            "media_key": "3_2122898317067874304"
+          },
+          {
+            "media_key": "3_2122898317143343104"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "沉迷在捆绑艺术里...无法自拔... https://t.co/20ZjblK1my"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-22T08:44:46.000Z",
+        "description": "可以叫小杀\n@lengcuicui119（日常版）\n我的旅行报告👇🏻",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 20,
+                "start": 6,
+                "username": "lengcuicui119"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "kdocs.cn/l/ck8FK6qyzSlm…",
+                "end": 23,
+                "expanded_url": "https://www.kdocs.cn/l/ck8FK6qyzSlm?f=301",
+                "start": 0,
+                "url": "https://t.co/FW3Drp31XR"
+              }
+            ]
+          }
+        },
+        "id": "2057743680061255680",
+        "is_identity_verified": false,
+        "location": "✟升天✟ ",
+        "most_recent_tweet_id": "2122898349213048983",
+        "name": "山本殺し",
+        "pinned_tweet_id": "2103357747303694610",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2057743680061255680/1779439885",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2057744621166628864/0Fz6K0Ld_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 581,
+          "following_count": 281,
+          "like_count": 3869,
+          "listed_count": 0,
+          "media_count": 12,
+          "tweet_count": 858
+        },
+        "url": "https://t.co/FW3Drp31XR",
+        "username": "Koroshiiiiiii",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
